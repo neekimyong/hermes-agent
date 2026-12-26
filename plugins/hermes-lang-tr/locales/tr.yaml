@@ -1597,7 +1597,7 @@ slash:
     reload-mcp: "MCP sunucularını yapılandırmadan yeniden yükle"
     reload-skills: "Yeni veya kaldırılmış skill'ler için {home}/skills/ dizinini yeniden tara"
   rewind:
-    description: "Düzenleyip yeniden göndermek için önceki bir isteme geri sar veya oradan çatalla (Esc Esc)"
+    description: "Düzenleyip yeniden göndermek için önceki bir isteme geri sar veya oradan çatalla (Esc)"
   approve:
     description: "Bekleyen tehlikeli bir komutu onayla"
   bg:
@@ -1800,7 +1800,7 @@ cli:
     keys_hint: "Döküme göz atılıyor · ↑↓/jk kaydır · ←→/hl istemler · ↵ düzenle · f çatalla · esc geri"
     prime_hint: "önceki mesajı düzenlemek için tekrar esc"
     no_previous: "Düzenlenecek önceki mesaj yok."
-    editing_hint: "↺ İstem {number} düzenleniyor — Enter buraya geri sarar ve gönderir · Esc Esc iptal eder"
+    editing_hint: "↺ İstem {number} düzenleniyor — Enter buraya geri sarar ve gönderir · Esc iptal eder"
     edit_cancelled: "↺ Geri sarma iptal edildi; hiçbir şey kaldırılmadı."
     rewound: "↺ İstem {number}'e geri sarıldı ({count} mesaj arşivlendi); düzenleme gönderiliyor."
     forked: "⑂ İstem {number} öncesinden çatallandı; özgün oturum {parent} değişmedi. Aşağıdaki istemi düzenleyin ve göndermek için Enter'a basın."
@@ -3006,7 +3006,7 @@ cli:
       attached: "📎 Görüntü eklendi: {name}"
       now_type_prompt: "Şimdi isteminizi yazın (veya tek sorgu modunda --image kullanın): {text}"
     tools:
-      usage: "(._.) Kullanım: /tools {subcommand} <ad> [ad ...]"
+      usage: "(._.) Kullanım: /tools {subcommand} <isim> [isim ...]"
       example_toolset: "Yerleşik araç seti:  /tools {subcommand} web"
       example_mcp: "MCP aracı:           /tools {subcommand} github:create_issue"
       disabling: "{names} devre dışı bırakılıyor..."
@@ -3740,7 +3740,7 @@ tips:
   t022: "/browser connect tarayıcı araçlarını CDP üzerinden çalışan Chromium tabanlı tarayıcınıza bağlar."
   t023: "/plugins kurulu eklentileri ve durumlarını listeler."
   t024: "/cron zamanlanmış görevleri yönetir — herhangi bir platforma teslim edilen yinelenen istemler kurun."
-  t025: "/reload mcp MCP sunucu yapılandırmasını yeniden başlatmadan anında yeniden yükler."
+  t025: "/reload mcp, MCP sunucu yapılandırmasını yeniden başlatmadan anında yeniden yükler."
   t026: "/usage token kullanımını, maliyet dağılımını ve oturum süresini gösterir."
   t027: "/insights son 30 günün kullanım analizlerini gösterir."
   t028: "/paste panonuzda görsel olup olmadığını kontrol eder ve sonraki mesajınıza ekler."
